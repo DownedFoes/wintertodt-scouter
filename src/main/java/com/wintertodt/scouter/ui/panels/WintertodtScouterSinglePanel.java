@@ -114,6 +114,99 @@ public class WintertodtScouterSinglePanel extends JPanel
 				setBackground(lastBackground);
 			}
 		});
+
+		// Ensure child labels also dispatch mouse events to the panel so double-clicks
+		// on the labels are handled the same as clicking the panel background
+		world.addMouseListener(new MouseAdapter()
+		{
+			@Override
+			public void mouseClicked(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+
+			@Override
+			public void mousePressed(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+
+			@Override
+			public void mouseReleased(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+
+			@Override
+			public void mouseEntered(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+
+			@Override
+			public void mouseExited(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+		});
+
+		nameLabel.addMouseListener(new MouseAdapter()
+		{
+			@Override
+			public void mouseClicked(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mousePressed(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mouseReleased(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mouseEntered(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mouseExited(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+		});
+
+		time.addMouseListener(new MouseAdapter()
+		{
+			@Override
+			public void mouseClicked(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mousePressed(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mouseReleased(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mouseEntered(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+			@Override
+			public void mouseExited(MouseEvent e)
+			{
+				dispatchEvent(e);
+			}
+		});
 	}
 
 

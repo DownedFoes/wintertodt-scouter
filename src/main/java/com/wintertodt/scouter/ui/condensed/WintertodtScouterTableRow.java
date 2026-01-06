@@ -193,6 +193,13 @@ public class WintertodtScouterTableRow extends JPanel
 		status.add(healthField, BorderLayout.CENTER);
 		status.add(timerField, BorderLayout.EAST);
 
+		// Ensure clicks on child components bubble up to this panel so double-clicks
+		// on labels/progress bar reliably trigger the parent's mouse listener
+		this.worldField.addMouseListener(labelMouseListener);
+		this.healthBar.addMouseListener(labelMouseListener);
+		this.timerField.addMouseListener(labelMouseListener);
+		this.latency.addMouseListener(labelMouseListener);
+
 		add(status, BorderLayout.CENTER);
 
 	}
